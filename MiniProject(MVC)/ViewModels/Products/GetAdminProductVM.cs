@@ -1,4 +1,4 @@
-﻿namespace MultiShopProjectMVC.ViewModels
+﻿namespace MiniProject_MVC_.ViewModels
 {
     public class GetAdminProductVM
     {
